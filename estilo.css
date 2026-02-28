@@ -1,0 +1,99 @@
+body {
+    background-color: rgb(57, 3, 3);
+    border: solid 5px black;
+}
+
+h1 {
+    text-align: center;
+    border: solid 5px black;
+    border-radius: 50px;
+    color: rgb(57, 3, 3);
+    background: black;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    margin-left: 60px;
+    margin-right: 60px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button {
+    text-align: center;
+    text-decoration: none;
+    border: solid 3px black;
+    border-radius: 1000px;
+    padding: 10px;
+    color: rgb(57, 3, 3);
+    background: black;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button:hover {
+    transition: all 1s ease-in 1s ease-out;
+    cursor: pointer;
+    background: rgb(57, 3, 3);
+    color: black;
+    transform: (20px);
+}
+
+.but {
+    text-align: center;
+    text-decoration: none;
+    border: solid 3px black;
+    border-radius: 100px;
+    padding: 25px;
+    color: rgb(57, 3, 3);
+    background: black;
+    font-size: 20px;
+    margin-left: 70%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+p {
+    text-align: left;
+    color: black;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+hr {
+    border-color: black;
+    border-radius: 100px;
+    border: solid 2px black;
+}
+
+iframe {
+    border: solid 5px black;
+    border-radius: 30px;
+
+}
+
+iframe:hover {
+    cursor: pointer;
+    border-color: white;
+    transition: all 1s ease-in-out;
+}
+
+h2 {
+    border: solid 2px black;
+    border-radius: 20px;
+    margin-right: 60%;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ul {
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.tn {
+    font-size: 200px;
+}
